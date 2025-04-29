@@ -6,31 +6,36 @@
 
 <br>
 
-# Nome do projeto
+# Enterprise challenge - Sprint 2
 
-## Nome do grupo
-
-## Grupo 20
-
-## 👨‍🎓 Integrantes: 
-- <a href="https://www.linkedin.com/in/caiorcastro/">Caio Rodrigues Castro</a> 
-- <a href="https://www.linkedin.com/in/ederson-badeca/">Ederson Luiz Badeca dos Santos</a> 
-- <a href="https://www.linkedin.com/in/digitalmanagerfelipesoares/">Felipe Soares Nascimento</a>
-- <a href="https://www.linkedin.com/in/lfhillesheim/">Lucas Ferreira Hillesheim</a>
-- <a href="https://www.linkedin.com/in/luisfuturist/">Luís Fillipe Emidio</a>
+## 👨‍🎓 Integrantes:
+- <a href="https://www.linkedin.com/in/ederson-badeca/">Ederson Luiz Badeca dos Santos</a>
 
 
 ## 👩‍🏫 Professores:
-### Tutor(a) 
-- <a href="https://www.linkedin.com/in/lucas-gomes-moreira-15a8452a/">Lucas Gomes</a>
+### Tutor(a)
+- <a href="https://www.linkedin.com/company/inova-fusca">Leonardo Ruiz Orabona</a>
 ### Coordenador(a)
 - <a href="https://www.linkedin.com/in/profandregodoi/">André Godoi Chiovato</a>
 
 
 ## 📜 Descrição
 
-*Descreva seu projeto com base no texto do PBL (até 600 palavras)*
+Este projeto utiliza dados de NDVI (Normalized Difference Vegetation Index) para análise e previsão de produtividade agrícola. A solução desenvolvida realiza o processamento, limpeza e extração de features a partir de dados históricos de NDVI, permitindo a criação de um produto de dados estruturado para consumo em modelos de aprendizado de máquina.
 
+### Principais etapas do projeto:
+
+1. **Carregamento e limpeza de dados**: Os dados de NDVI são carregados de uma planilha Excel, tratados para remoção de inconsistências e enriquecidos com informações adicionais, como mês e ano.
+2. **Extração de features**: São calculadas métricas como NDVI médio anual, NDVI médio nos períodos de floração e colheita, além dos valores máximos e mínimos anuais.
+3. **Armazenamento de dados**: As features extraídas são salvas em um diretório estruturado de feature store, permitindo fácil reutilização.
+4. **Treinamento de modelos**: Dois modelos de regressão, Random Forest e KNN, são treinados para prever o NDVI médio anual com base nas features extraídas.
+5. **Avaliação de modelos**: Os modelos são avaliados utilizando métricas como MAE, RMSE e R², além de visualizações comparativas entre valores reais e previstos.
+
+A solução é implementada em Python, utilizando bibliotecas como `pandas`, `matplotlib`, `seaborn` e `scikit-learn`. O objetivo é fornecer insights sobre a produtividade agrícola e identificar padrões que auxiliem na tomada de decisões estratégicas.
+
+## Detalhamento técnico
+
+[Clique aqui para visualizar o detalhamento técnico](./document/ai_project_document_fiap.md)
 
 ## 📁 Estrutura de pastas
 
@@ -52,14 +57,11 @@ Dentre os arquivos e pastas presentes na raiz do projeto, definem-se:
 
 ## 🔧 Como executar o código
 
-*Acrescentar as informações necessárias sobre pré-requisitos (IDEs, serviços, bibliotecas etc.) e instalação básica do projeto, descrevendo eventuais versões utilizadas. Colocar um passo a passo de como o leitor pode baixar o seu código e executá-lo a partir de sua máquina ou seu repositório. Considere a explicação organizada em fase.*
-
-
-## 🗃 Histórico de lançamentos
-
-* 0.5.0 - XX/XX/2024
-    * 
-* 0.4.0 - XX/XX/2024
+### Pré-requisitos
+Certifique-se de que você possui os seguintes itens instalados em sua máquina:
+- **Python 3.8+**
+- **Bibliotecas Python**: `pandas`, `matplotlib`, `seaborn`, `scikit-learn`, `numpy`
+- **Google Colab** importe o notebook para o colab, atualize os caminhos dos arquivos.
 
 
 ## 📋 Licença

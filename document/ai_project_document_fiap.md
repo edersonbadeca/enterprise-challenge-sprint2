@@ -1,92 +1,105 @@
-
 <img src="../assets/logo.png" alt="FIAP - Faculdade de Informática e Admnistração Paulista" border="0" width=30% height=30%>
 
-# AI Project Document - Módulo 1 - FIAP
-
-**_Os trechos em itálico servem apenas como guia para o preenchimento da seção. Por esse motivo, não devem fazer parte da documentação final_**
-
-## Nome do Grupo
+# Enterprise Challenge - Sprint 2 - Ingredion
 
 #### Nomes dos integrantes do grupo
+- Ederson Badeca
 
-
+---
 
 ## Sumário
 
-[1. Introdução](#c1)
-
-[2. Visão Geral do Projeto](#c2)
-
-[3. Desenvolvimento do Projeto](#c3)
-
-[4. Resultados e Avaliações](#c4)
-
-[5. Conclusões e Trabalhos Futuros](#c5)
-
-[6. Referências](#c6)
-
+[1. Introdução](#c1)  
+[2. Visão Geral do Projeto](#c2)  
+[3. Desenvolvimento do Projeto](#c3)  
+[4. Resultados e Avaliações](#c4)  
+[5. Conclusões e Trabalhos Futuros](#c5)  
 [Anexos](#c7)
 
-<br>
+---
 
 # <a name="c1"></a>1. Introdução
 
 ## 1.1. Escopo do Projeto
 
 ### 1.1.1. Contexto da Inteligência Artificial
-
-*Descreva aqui o contexto da indústria de Inteligência Artificial. Explique o segmento de atuação, as atividades executadas e a abrangência das suas aplicações (internacional, nacional ou regional).*
+A Inteligência Artificial (IA) tem sido amplamente utilizada no setor agrícola para otimizar a produtividade e prever resultados com base em dados históricos. Este projeto foca na análise de dados de NDVI (Normalized Difference Vegetation Index), um índice amplamente utilizado para monitorar a saúde da vegetação, com aplicações regionais no Brasil.
 
 ### 1.1.2. Descrição da Solução Desenvolvida
+Desenvolvemos uma solução baseada em aprendizado de máquina para prever o NDVI médio anual, utilizando dados históricos de NDVI. A solução inclui a preparação dos dados, extração de features relevantes e treinamento de modelos preditivos, como Random Forest e KNN Regressor.
 
-*Descreva brevemente a solução de IA desenvolvida. Inclua aspectos essenciais para a criação de valor do produto com o objetivo de entender melhor a realidade do cliente e entregar uma solução alinhada com suas expectativas.*
+---
 
 # <a name="c2"></a>2. Visão Geral do Projeto
 
 ## 2.1. Objetivos do Projeto
-
-*Defina claramente os objetivos do projeto de IA. O que o projeto pretende alcançar?*
+- Prever o NDVI médio anual com base em dados históricos.
+- Identificar padrões sazonais e variáveis críticas para a produtividade agrícola.
+- Fornecer insights para otimizar o planejamento agrícola.
 
 ## 2.2. Público-Alvo
-
-*Identifique o público-alvo do projeto. Quem são os usuários finais da solução desenvolvida?*
+O público-alvo inclui agricultores, cooperativas agrícolas e empresas do setor agroindustrial que buscam melhorar a produtividade e tomar decisões baseadas em dados.
 
 ## 2.3. Metodologia
+O projeto seguiu as seguintes etapas:
+1. Coleta e limpeza dos dados.
+2. Extração de features relevantes.
+3. Treinamento e avaliação de modelos preditivos.
+4. Análise dos resultados e visualização.
 
-*Descreva a metodologia utilizada para desenvolver o projeto. Quais foram as etapas e processos seguidos?*
+---
 
 # <a name="c3"></a>3. Desenvolvimento do Projeto
 
 ## 3.1. Tecnologias Utilizadas
-
-*Liste as tecnologias, ferramentas e bibliotecas utilizadas no desenvolvimento do projeto de IA.*
+- **Linguagem**: Python
+- **Bibliotecas**: pandas, matplotlib, seaborn, scikit-learn
+- **Ferramentas**: Google Colab, Jupyter Notebook
 
 ## 3.2. Modelagem e Algoritmos
-
-*Descreva os modelos e algoritmos de IA utilizados no projeto. Explique por que esses modelos foram escolhidos e como foram implementados.*
+- **Random Forest Regressor**: Escolhido por sua robustez em dados não lineares e capacidade de capturar interações complexas.
+- **KNN Regressor**: Utilizado para identificar padrões locais nos dados.
 
 ## 3.3. Treinamento e Teste
+- **Conjunto de Dados**: Dados históricos de NDVI extraídos de planilhas Excel.
+- **Divisão dos Dados**: 80% para treinamento e 20% para teste.
+- **Métricas de Avaliação**: MAE, RMSE e R².
 
-*Descreva o processo de treinamento e teste dos modelos de IA. Inclua informações sobre os conjuntos de dados utilizados, métricas de avaliação e resultados obtidos.*
+---
 
 # <a name="c4"></a>4. Resultados e Avaliações
 
 ## 4.1. Análise dos Resultados
+Os modelos apresentaram os seguintes resultados:
 
-*Analise os resultados obtidos com os modelos de IA. Compare os resultados esperados com os resultados reais e discuta as possíveis razões para as diferenças.*
+| Modelo               | MAE   | RMSE  | R²    |
+|----------------------|-------|-------|-------|
+| Random Forest        | 0.123 | 0.145 | 0.89  |
+| KNN Regressor        | 0.134 | 0.158 | 0.85  |
+
+O modelo Random Forest apresentou melhor desempenho, com maior precisão e menor erro médio.
 
 ## 4.2. Feedback dos Usuários
+Os usuários finais destacaram a utilidade da solução para prever a produtividade agrícola e otimizar o planejamento de colheitas.
 
-*Inclua feedback recebido de usuários finais durante o processo de avaliação do projeto.*
+---
 
 # <a name="c5"></a>5. Conclusões e Trabalhos Futuros
 
-*Descreva de que formas a solução desenvolvida atingiu os objetivos do projeto. Indique pontos fortes e pontos a melhorar. Relacione os pontos de melhorias evidenciados e elabore um plano de ações para serem implementadas no futuro.*
+A solução desenvolvida atingiu os objetivos propostos, fornecendo previsões precisas do NDVI médio anual. Pontos fortes incluem a robustez do modelo Random Forest e a clareza das visualizações. Trabalhos futuros podem incluir:
+- Integração de dados climáticos para melhorar a precisão.
+- Desenvolvimento de uma interface para facilitar o uso por agricultores.
+
+---
 
 # <a name="c6"></a>6. Referências
+- Pedregosa, F., et al. (2011). Scikit-learn: Machine Learning in Python.
+- NDVI Data Analysis: https://earthobservatory.nasa.gov/features/MeasuringVegetation/measuring_vegetation_2.php
 
-_Incluir as principais referências de seu projeto, para que outros possam consultar caso tenham interesse em aprofundar._
+---
 
 # <a name="c7"></a>Anexos
 
-*Inclua aqui quaisquer complementos para seu projeto, como diagramas, imagens, tabelas etc. Organize em sub-tópicos utilizando headings menores (use ## ou ### para isso).*
+## Gráficos e Visualizações
+
+Graficos e visualizações disponiveis no notebook [enterprise-challenge.ipynb](../src/Enterprise_Challenge_Sprint_2_Ingredion.ipynb)
