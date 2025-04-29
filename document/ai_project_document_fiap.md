@@ -92,12 +92,6 @@ A solução desenvolvida atingiu os objetivos propostos, fornecendo previsões p
 
 ---
 
-# <a name="c6"></a>6. Referências
-- Pedregosa, F., et al. (2011). Scikit-learn: Machine Learning in Python.
-- NDVI Data Analysis: https://earthobservatory.nasa.gov/features/MeasuringVegetation/measuring_vegetation_2.php
-
----
-
 # <a name="c7"></a>Anexos
 
 ## Gráficos e Visualizações
