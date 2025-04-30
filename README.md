@@ -6,6 +6,11 @@
 
 <br>
 
+<p align="center">
+<img src="assets/dot_a.png" alt=".a made by people for people" border="0" width=20% height=20% align="right">
+</p>
+<br>
+
 # Enterprise challenge - Sprint 2
 
 ## 👨‍🎓 Integrantes:
@@ -18,6 +23,9 @@
 ### Coordenador(a)
 - <a href="https://www.linkedin.com/in/profandregodoi/">André Godoi Chiovato</a>
 
+## Link video do youtube
+
+- [Link do vídeo](https://youtu.be/d_WgQ_ZU-sU)
 
 ## 📜 Descrição
 
