@@ -7,7 +7,7 @@
 <br>
 
 <p align="center">
-<img src="assets/dot_a.png" alt=".a made by people for people" border="0" width=20% height=20% align="right">
+<img src="assets/dot_a.png" alt=".a made by people for people" border="0" width=50% height=50% align="center">
 </p>
 <br>
 
